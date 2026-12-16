@@ -1,1 +1,48 @@
+  background-color: #f3f4f6;
+  font-family: 'Inter', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+
+.novel-container {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  padding: 32px;
+  max-width: 500px;
+  width: 90%;
+  text-align: center;
+}
+
+#character-name {
+  color: #3730a3;
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+#story-text {
+  color: #292524;
+  font-size: 16px;
+  line-height: 1.5;
+  margin-bottom: 24px;
+}
+
+#choices-container button {
+  background-color: #4338ca;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  margin: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+#choices-container button:hover {
+  background-color: #3730a3;
+  transform: translateY(-2px);
+}
 

@@ -1,3 +1,5 @@
+  /* Базовые стили страницы и центрирование контента */
+body {
   background-color: #f3f4f6;
   font-family: 'Inter', sans-serif;
   display: flex;
@@ -5,7 +7,9 @@
   align-items: center;
   min-height: 100vh;
   margin: 0;
+}
 
+/* Карточка новеллы: белая подложка, скругление и тень */
 .novel-container {
   background: #ffffff;
   border-radius: 16px;
@@ -16,12 +20,14 @@
   text-align: center;
 }
 
+/* Заголовок с именем персонажа */
 #character-name {
   color: #3730a3;
   font-size: 24px;
   margin-bottom: 12px;
 }
 
+/* Текст реплики или описания сцены */
 #story-text {
   color: #292524;
   font-size: 16px;
@@ -29,6 +35,7 @@
   margin-bottom: 24px;
 }
 
+/* Стили для кнопок выбора */
 #choices-container button {
   background-color: #4338ca;
   color: #ffffff;
@@ -41,8 +48,8 @@
   transition: background-color 0.2s ease, transform 0.1s ease;
 }
 
+/* Эффект наведения на кнопку */
 #choices-container button:hover {
   background-color: #3730a3;
   transform: translateY(-2px);
 }
-
